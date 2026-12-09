@@ -35,30 +35,34 @@ A comprehensive job portal mobile application built with React Native and Expo, 
 ## 📱 Screenshots
 
 ### Login & Authentication
-![Login Screen](screenshots/login.png)
+![Login Screen](screenshots/01_login.png)
+![Sign Up](screenshots/02_signup.png)
 
 ### Job Seeker Features
 
 #### Dashboard
-![Dashboard](screenshots/dashboard.png)
-![Dashboard Alternative](screenshots/dash.jpg)
+![Dashboard](screenshots/03_home.png)
 
 #### Job Search & Applications
-![Job Search](screenshots/jobss.png)
-![Applications](screenshots/applications.jpg)
+![Job Search](screenshots/04_search.png)
+![Job Filters](screenshots/05_filters.png)
+![Job Details](screenshots/06_jobdetail.png)
+![Applications](screenshots/07_applied.png)
 
 #### Profile Management
-![Profile](screenshots/profile.png)
-![Profile Alternative](screenshots/profilee.png)
+![Profile](screenshots/08_profile.png)
 
 ### Employer Features
 
 #### Job Management
-![Post Job](screenshots/post.png)
-![My Jobs](screenshots/myjob.png)
+![Employer Dashboard](screenshots/09_employer.png)
+![My Jobs](screenshots/10_myjobs.png)
+![Post Job](screenshots/11_post.png)
 
 #### Candidate Management
-![Candidates](screenshots/candidate.png)
+![Candidates](screenshots/12_candidates.png)
+![Candidate Details](screenshots/13_candidate.png)
+![Company Profile](screenshots/14_company.png)
 
 ## 🔧 Installation & Setup
 
