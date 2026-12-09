@@ -35,34 +35,46 @@ A comprehensive job portal mobile application built with React Native and Expo, 
 ## 📱 Screenshots
 
 ### Login & Authentication
-![Login Screen](screenshots/01_login.png)
-![Sign Up](screenshots/02_signup.png)
+<p>
+  <img src="screenshots/01_login.png" alt="Login screen" width="150">
+  <img src="screenshots/02_signup.png" alt="Sign up" width="150">
+</p>
 
 ### Job Seeker Features
 
 #### Dashboard
-![Dashboard](screenshots/03_home.png)
+<p>
+  <img src="screenshots/03_home.png" alt="Job seeker dashboard" width="150">
+</p>
 
 #### Job Search & Applications
-![Job Search](screenshots/04_search.png)
-![Job Filters](screenshots/05_filters.png)
-![Job Details](screenshots/06_jobdetail.png)
-![Applications](screenshots/07_applied.png)
+<p>
+  <img src="screenshots/04_search.png" alt="Job search" width="150">
+  <img src="screenshots/05_filters.png" alt="Job filters" width="150">
+  <img src="screenshots/06_jobdetail.png" alt="Job details" width="150">
+  <img src="screenshots/07_applied.png" alt="Applications" width="150">
+</p>
 
 #### Profile Management
-![Profile](screenshots/08_profile.png)
+<p>
+  <img src="screenshots/08_profile.png" alt="Job seeker profile" width="150">
+</p>
 
 ### Employer Features
 
 #### Job Management
-![Employer Dashboard](screenshots/09_employer.png)
-![My Jobs](screenshots/10_myjobs.png)
-![Post Job](screenshots/11_post.png)
+<p>
+  <img src="screenshots/09_employer.png" alt="Employer dashboard" width="150">
+  <img src="screenshots/10_myjobs.png" alt="My jobs" width="150">
+  <img src="screenshots/11_post.png" alt="Post a job" width="150">
+</p>
 
 #### Candidate Management
-![Candidates](screenshots/12_candidates.png)
-![Candidate Details](screenshots/13_candidate.png)
-![Company Profile](screenshots/14_company.png)
+<p>
+  <img src="screenshots/12_candidates.png" alt="Candidates" width="150">
+  <img src="screenshots/13_candidate.png" alt="Candidate details" width="150">
+  <img src="screenshots/14_company.png" alt="Company profile" width="150">
+</p>
 
 ## 🔧 Installation & Setup
 
